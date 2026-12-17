@@ -33,7 +33,7 @@ function choose(value: unknown) {
         :value="theme.id"
         :aria-label="$t(theme.labelKey)"
         :title="showLabels ? undefined : $t(theme.labelKey)"
-        class="data-[state=on]:bg-primary/15 data-[state=on]:text-primary"
+        class="data-[state=on]:bg-primary/15 data-[state=on]:text-foreground"
       >
         <component :is="theme.icon" aria-hidden="true" />
         <span v-if="showLabels">{{ $t(theme.labelKey) }}</span>

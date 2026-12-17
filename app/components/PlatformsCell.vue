@@ -57,9 +57,11 @@ async function tick(list: ListName, platformId: number, on: boolean) {
       <button
         type="button"
         class="-mx-1.5 flex max-w-64 flex-wrap items-center gap-1 rounded-md px-1.5 py-1 text-left outline-none hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring"
-        :aria-label="$t('table.editPlatforms', { name: item.name })"
       >
         <PlatformChips :owned="shown.owned" :wanted="shown.wanted" />
+        <span class="sr-only">{{
+          $t('table.editPlatforms', { name: item.name })
+        }}</span>
         <Plus
           v-if="!shown.owned.length && !shown.wanted.length"
           class="size-4 text-muted-foreground"

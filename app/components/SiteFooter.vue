@@ -52,7 +52,7 @@ const linkClass = 'underline-offset-4 hover:text-foreground hover:underline'
       <p class="sm:order-2">
         {{ $t('footer.copyright', { year }) }}
         <span
-          class="ml-2 font-mono text-[0.625rem] opacity-70"
+          class="ml-2 font-mono text-[0.625rem]"
           :title="$t('footer.version')"
           >{{ version }}</span
         >
